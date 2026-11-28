@@ -1,0 +1,6 @@
+apiVersion: v2
+name: mysql
+description: MariaDB STS helm chart. 
+version: 0.1.1
+appVersion: "11.4"
+type: application

@@ -1,0 +1,20 @@
+auth:
+  rootPassword: ""
+  database: app_db
+  username: app_user
+  password: ""
+image:
+  repository: mariadb
+  tag: "11.4"
+  pullPolicy: IfNotPresent
+persistence:
+  enabled: true
+  storageClass: local-path
+  size: 10Gi
+resources:
+  requests:
+    cpu: 250m
+    memory: 512Mi
+  limits:
+    cpu: "1000m"
+    memory: 1Gi

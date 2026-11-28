@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>helminfra — Helm chart repository</title>
+  <style>
+    body { max-width: 960px; margin: 3rem auto; padding: 0 1.25rem; font: 16px/1.6 system-ui, sans-serif; color: #24292f; }
+    code, pre { background: #f6f8fa; border-radius: 6px; }
+    code { padding: .15em .35em; }
+    pre { padding: 1rem; overflow-x: auto; }
+    pre code { padding: 0; background: transparent; border-radius: 0; }
+    a { color: #0969da; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; }
+    th, td { padding: .6rem; text-align: left; border-bottom: 1px solid #d0d7de; }
+    th { background: #f6f8fa; }
+  </style>
+</head>
+<body>
+  <h1>helminfra</h1>
+  <p>Public Helm chart repository. Charts are available through the classic Helm repository and as OCI packages.</p>
+
+  <h2>Classic Helm repository</h2>
+  <p>Add this repository and search its available charts:</p>
+<pre><code>helm repo add helminfra https://pavlozt.github.io/helminfra
+helm repo update helminfra
+helm search repo helminfra/mysql</code></pre>
+  <p>Repository index: <a href="./index.yaml">index.yaml</a>.</p>
+
+  <h2>Available charts</h2>
+  <table>
+    <thead>
+      <tr><th>Chart</th><th>Version</th><th>App version</th><th>Description</th><th>Package</th></tr>
+    </thead>
+    <tbody>
+      <!-- charts:start -->
+      <!-- charts:end -->
+    </tbody>
+  </table>
+
+  <h2>OCI packages</h2>
+  <p>Install directly from GHCR, for example:</p>
+  <pre><code>helm install my-mysql oci://ghcr.io/pavlozt/helminfra/mysql --version 0.1.1</code></pre>
+  <p>Source code and chart descriptions are available in the <a href="https://github.com/pavlozt/helminfra">GitHub repository</a>.</p>
+</body>
+</html>

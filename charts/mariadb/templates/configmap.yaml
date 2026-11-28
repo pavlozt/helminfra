@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "mysql.name" . }}-config
+  labels:
+    {{- include "mysql.labels" . | nindent 4 }}
+data:
+  custom.cnf: |
+    [client]
+    default-character-set = utf8mb4
+
+    [mysql]
+    default-character-set = utf8mb4
+
+    [mysqld]
+    bind-address = 0.0.0.0
+    port = 3306
+    max_connections = 150
+    max_allowed_packet = 32M
+    skip-name-resolve = on
+    character-set-server = utf8mb4
+    collation-server = utf8mb4_unicode_ci
+    innodb_buffer_pool_size = 512M
+    innodb_log_file_size = 128M
+    innodb_flush_method = O_DIRECT
+    innodb_file_per_table = on
+    wait_timeout = 600
+    interactive_timeout = 600
+    tmp_table_size = 32M
+    max_heap_table_size = 32M
+    long_query_time = 2
