@@ -3,7 +3,7 @@ name: Publish Helm charts and Pages
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - "charts/**"
       - "pages/**"
