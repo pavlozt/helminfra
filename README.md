@@ -5,7 +5,7 @@ A Helm chart repository for managing web application dependencies. Charts are av
 ## Components
 
 <!-- chart-packages:start -->
-| Chart | Version | App version | Description | vars |
+| Chart | Version | App version | Description | Values |
 | --- | --- | --- | --- | --- |
 | `mysql` | `0.1.1` | `11.4` | MariaDB STS helm chart. | [values](charts/mariadb/values.yaml) |
 <!-- chart-packages:end -->
